@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ItemData" load_steps=5 format=3 uid="uid://cqbasagbrmptk"]
+
+[ext_resource type="Script" uid="uid://2qljwj32qxjv" path="res://Items/scripts/item_data.gd" id="1_5ujwg"]
+[ext_resource type="Script" uid="uid://ccupsnvq5n7t3" path="res://Items/Item_Effects/item_effect.gd" id="1_yq8b3"]
+[ext_resource type="Texture2D" uid="uid://culhiq0vrt88" path="res://Items/items.png" id="2_kvxp5"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yq8b3"]
+atlas = ExtResource("2_kvxp5")
+region = Rect2(0, 0, 32, 32)
+
+[resource]
+script = ExtResource("1_5ujwg")
+name = "Gema"
+description = "Una joya que brilla con la luz del amanecer, pulsando suavemente con energía interior. Se dice que revitaliza a quien la posee."
+texture = SubResource("AtlasTexture_yq8b3")
+effects = Array[ExtResource("1_yq8b3")]([])
+metadata/_custom_type_script = "uid://2qljwj32qxjv"

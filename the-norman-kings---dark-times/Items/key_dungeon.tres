@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ItemData" load_steps=5 format=3 uid="uid://crv1b3h8q2ctb"]
+
+[ext_resource type="Script" uid="uid://ccupsnvq5n7t3" path="res://Items/Item_Effects/item_effect.gd" id="1_tdgsu"]
+[ext_resource type="Script" uid="uid://2qljwj32qxjv" path="res://Items/scripts/item_data.gd" id="2_u6d1n"]
+[ext_resource type="Texture2D" uid="uid://culhiq0vrt88" path="res://Items/items.png" id="3_u6d1n"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y1yal"]
+atlas = ExtResource("3_u6d1n")
+region = Rect2(224, 0, 32, 32)
+
+[resource]
+script = ExtResource("2_u6d1n")
+name = "Llave de Mazmorra"
+description = "Una llave con una apariencia interesante. ¿Quién sabe qué tipo de puerta desbloqueará?"
+texture = SubResource("AtlasTexture_y1yal")
+effects = Array[ExtResource("1_tdgsu")]([])
+metadata/_custom_type_script = "uid://2qljwj32qxjv"

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ItemData" load_steps=5 format=3 uid="uid://btpkghds0bdgf"]
+
+[ext_resource type="Script" uid="uid://ccupsnvq5n7t3" path="res://Items/Item_Effects/item_effect.gd" id="1_gqhqt"]
+[ext_resource type="Script" uid="uid://2qljwj32qxjv" path="res://Items/scripts/item_data.gd" id="1_mndqm"]
+[ext_resource type="Texture2D" uid="uid://culhiq0vrt88" path="res://Items/items.png" id="2_6sq6v"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gqhqt"]
+atlas = ExtResource("2_6sq6v")
+region = Rect2(64, 0, 32, 32)
+
+[resource]
+script = ExtResource("1_mndqm")
+name = "Piedra"
+description = "¿A quién no le encanta coleccionar piedras?"
+texture = SubResource("AtlasTexture_gqhqt")
+effects = Array[ExtResource("1_gqhqt")]([])
+metadata/_custom_type_script = "uid://2qljwj32qxjv"

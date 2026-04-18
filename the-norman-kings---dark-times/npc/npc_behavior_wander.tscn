@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://dj0b6mm0b2410"]
+
+[ext_resource type="Script" uid="uid://c2y32l5buxxtv" path="res://npc/scripts/npc_behavior_wander.gd" id="1_h0y2q"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_h0y2q"]
+radius = 96.0
+
+[node name="NpcWanderBehavior" type="Node2D"]
+script = ExtResource("1_h0y2q")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_h0y2q")
+debug_color = Color(1, 0.788235, 0.223529, 0.0352941)

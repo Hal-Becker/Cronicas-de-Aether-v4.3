@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="ItemData" load_steps=8 format=3 uid="uid://blnsqkc5pviik"]
+
+[ext_resource type="Script" uid="uid://ccupsnvq5n7t3" path="res://Items/Item_Effects/item_effect.gd" id="1_xwhp1"]
+[ext_resource type="AudioStream" uid="uid://bhwog7i6rqax0" path="res://Items/Item_Effects/hp-up.wav" id="2_3wksx"]
+[ext_resource type="Script" uid="uid://2qljwj32qxjv" path="res://Items/scripts/item_data.gd" id="2_ovoyb"]
+[ext_resource type="Script" uid="uid://bvc7jsk6uo3oc" path="res://Items/Item_Effects/item_effect_heal.gd" id="3_nj3b8"]
+[ext_resource type="Texture2D" uid="uid://culhiq0vrt88" path="res://Items/items.png" id="5_xq26w"]
+
+[sub_resource type="Resource" id="Resource_0m7an"]
+script = ExtResource("3_nj3b8")
+heal_amount = 1
+audio = ExtResource("2_3wksx")
+use_description = ""
+metadata/_custom_type_script = "uid://bvc7jsk6uo3oc"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nido0"]
+atlas = ExtResource("5_xq26w")
+region = Rect2(192, 0, 32, 32)
+
+[resource]
+script = ExtResource("2_ovoyb")
+name = "Manzana"
+description = "Una manzana deliciosa que podría ayudarte."
+texture = SubResource("AtlasTexture_nido0")
+effects = Array[ExtResource("1_xwhp1")]([SubResource("Resource_0m7an")])
+metadata/_custom_type_script = "uid://2qljwj32qxjv"

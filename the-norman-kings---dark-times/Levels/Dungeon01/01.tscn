@@ -1,0 +1,46 @@
+[gd_scene load_steps=9 format=3 uid="uid://cfqbjfuv1alk5"]
+
+[ext_resource type="Script" uid="uid://b4il3tg0eymwq" path="res://Levels/Scripts/level.gd" id="1_2la2r"]
+[ext_resource type="AudioStream" uid="uid://l28kg4hfuw02" path="res://Levels/Music/example_music_03.ogg" id="2_uejuh"]
+[ext_resource type="PackedScene" uid="uid://dmnmq782f08v" path="res://Tile Maps/dungeon_01.tscn" id="2_ux7ia"]
+[ext_resource type="PackedScene" uid="uid://c81ch6eghdvip" path="res://Levels/player_spawn.tscn" id="3_swvnj"]
+[ext_resource type="PackedScene" uid="uid://dubi8a8ve7nnf" path="res://Levels/level_transition.tscn" id="4_ux7ia"]
+[ext_resource type="PackedScene" uid="uid://cbu11n564apci" path="res://Interactables/Dungeon/pressure_plate.tscn" id="5_swvnj"]
+[ext_resource type="PackedScene" uid="uid://dtkprgngpfgwj" path="res://Interactables/Dungeon/barred_door.tscn" id="6_m3xjo"]
+[ext_resource type="PackedScene" uid="uid://bhuwkgfblnd8l" path="res://Interactables/Dungeon/pushable_statue.tscn" id="7_4dhgi"]
+
+[node name="01" type="Node2D"]
+script = ExtResource("1_2la2r")
+music = ExtResource("2_uejuh")
+
+[node name="Dungeon_01_Tilemap" parent="." instance=ExtResource("2_ux7ia")]
+rendering_quadrant_size = 32
+layer_0/tile_data = PackedInt32Array(-1, 589825, 0, -65536, 655361, 0, -65535, 655361, 0, -65534, 655361, 0, -65533, 655361, 0, -65532, 262145, 5, -65531, 458753, 5, 4, 262145, 6, 65540, 262145, 7, 6, 262145, 6, 65542, 262145, 7, 5, 458753, 6, 65541, 458753, 7, 7, 327681, 6, 65543, 327681, 7, 8, 393217, 6, 65544, 393217, 7, 9, 458753, 6, 65545, 458753, 7, -65530, 262145, 5, -65529, 327681, 5, -65528, 393217, 5, -65527, 458753, 5, -65526, 262145, 5, 10, 262145, 6, 65546, 262145, 7, -65525, 458753, 5, 11, 458753, 6, 65547, 458753, 7, -65524, 720897, 0, -65523, 786433, 0, -65522, 851969, 0, -65521, 917505, 0, -65520, 983041, 0, 12, 786433, 1, 65548, 786433, 2, 13, 786433, 1, 65549, 786433, 2, 14, 851969, 1, 65550, 851969, 2, 15, 917505, 1, 65551, 917505, 2, 16, 983041, 1, 65552, 983041, 2, 131088, 983041, 1, 196624, 983041, 2, 262160, 983041, 1, 327696, 983041, 2, 131086, 851969, 3, 131087, 917505, 3, 196622, 851969, 3, 196623, 917505, 3, 262158, 851969, 3, 262159, 917505, 3, 327694, 851969, 3, 327695, 917505, 3, 131085, 786433, 3, 196621, 786433, 3, 262157, 786433, 3, 327693, 786433, 3, 393230, 851969, 4, 458766, 851969, 5, 393231, 917505, 4, 458767, 917505, 5, 458768, 983041, 5, 524304, 983041, 6, 393232, 983041, 4, 524299, 196609, 7, 524300, 720897, 6, 524301, 786433, 6, 524302, 851969, 6, 524303, 917505, 6, 524294, 1, 7, 524295, 65537, 7, 524296, 131073, 7, 524297, 196609, 7, 524298, 1, 7, 524289, 655361, 6, 524290, 720897, 6, 524291, 786433, 6, 524292, 1, 7, 524293, 196609, 7, 524288, 655361, 6, 589823, 589825, 6, 262143, 589825, 1, 327679, 589825, 2, 393215, 589825, 3, 458751, 589825, 4, 524287, 589825, 5, 65535, 589825, 1, 131071, 589825, 2, 196607, 589825, 3, 131075, 786433, 3, 196611, 786433, 3, 262147, 786433, 3, 327683, 786433, 3, 131076, 786433, 3, 196612, 131073, 1, 262148, 786433, 3, 327684, 786433, 3, 131077, 786433, 3, 196613, 786433, 3, 262149, 786433, 3, 327685, 786433, 3, 131078, 786433, 3, 196614, 786433, 3, 262150, 786433, 3, 327686, 131073, 1, 131079, 786433, 3, 196615, 786433, 3, 262151, 786433, 3, 327687, 786433, 3, 131080, 786433, 3, 196616, 786433, 3, 262152, 786433, 3, 327688, 786433, 3, 131081, 786433, 3, 196617, 65537, 1, 262153, 786433, 3, 327689, 786433, 3, 131082, 786433, 3, 196618, 786433, 3, 262154, 786433, 3, 327690, 65537, 1, 131083, 786433, 3, 196619, 786433, 3, 262155, 65537, 1, 327691, 786433, 3, 131084, 786433, 3, 196620, 65537, 1, 262156, 786433, 3, 327692, 786433, 3, 0, 655361, 1, 65536, 655361, 2, 1, 720897, 1, 65537, 720897, 2, 393216, 655361, 4, 458752, 655361, 5, 393217, 720897, 4, 458753, 720897, 5, 393218, 786433, 4, 458754, 786433, 5, 393219, 786433, 4, 458755, 786433, 5, 393220, 1, 5, 458756, 1, 6, 393221, 196609, 5, 458757, 196609, 6, 393222, 1, 5, 458758, 1, 6, 393223, 65537, 5, 458759, 65537, 6, 393224, 131073, 5, 458760, 131073, 6, 393225, 196609, 5, 458761, 196609, 6, 393226, 1, 5, 458762, 1, 6, 393227, 196609, 5, 458763, 196609, 6, 393228, 786433, 4, 458764, 786433, 5, 393229, 786433, 4, 458765, 786433, 5, 327680, 655361, 3, 327681, 720897, 3, 262144, 655361, 3, 262145, 720897, 3, 196608, 655361, 3, 196609, 720897, 3, 131072, 655361, 3, 131073, 720897, 3, 2, 786433, 1, 65538, 786433, 2, 3, 786433, 1, 65539, 786433, 2, 131074, 786433, 3, 196610, 786433, 3, 262146, 131073, 2, 327682, 786433, 3)
+
+[node name="PlayerSpawn" parent="." instance=ExtResource("3_swvnj")]
+position = Vector2(279, 144)
+
+[node name="LevelTransition" parent="." instance=ExtResource("4_ux7ia")]
+position = Vector2(256, 206)
+level = "uid://3jwchdsp0oo7"
+target_transition_area = "LevelTransition2"
+center_player = true
+side = 3
+
+[node name="LevelTransition2" parent="." instance=ExtResource("4_ux7ia")]
+position = Vector2(256, 48)
+level = "uid://cl7kowx148ylq"
+center_player = true
+side = 2
+
+[node name="PressurePlate" parent="." instance=ExtResource("5_swvnj")]
+position = Vector2(176, 128)
+
+[node name="BarredDoor" parent="." instance=ExtResource("6_m3xjo")]
+position = Vector2(224, 55)
+
+[node name="PushableStatue" parent="." instance=ExtResource("7_4dhgi")]
+position = Vector2(367, 113)
+
+[connection signal="activated" from="PressurePlate" to="BarredDoor" method="open_door"]
+[connection signal="deactivated" from="PressurePlate" to="BarredDoor" method="close_door"]

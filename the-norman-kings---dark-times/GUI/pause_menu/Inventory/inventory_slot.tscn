@@ -1,0 +1,31 @@
+[gd_scene load_steps=5 format=3 uid="uid://licis67mr1fh"]
+
+[ext_resource type="Script" uid="uid://jpojdcrovakt" path="res://GUI/pause_menu/Inventory/scripts/inventory_slot_ui.gd" id="1_2q3p7"]
+[ext_resource type="Texture2D" uid="uid://culhiq0vrt88" path="res://Items/items.png" id="1_aou5l"]
+[ext_resource type="FontFile" uid="uid://6mtgbor3j1on" path="res://GUI/fonts/m5x7.ttf" id="3_7vqlb"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2q3p7"]
+atlas = ExtResource("1_aou5l")
+region = Rect2(0, 0, 32, 32)
+
+[node name="InventorySlot" type="Button"]
+custom_minimum_size = Vector2(32, 32)
+offset_right = 32.0
+offset_bottom = 32.0
+script = ExtResource("1_2q3p7")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 0
+offset_right = 32.0
+offset_bottom = 32.0
+texture = SubResource("AtlasTexture_2q3p7")
+stretch_mode = 3
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_right = 30.0
+offset_bottom = 32.0
+theme_override_fonts/font = ExtResource("3_7vqlb")
+theme_override_font_sizes/font_size = 12
+text = "99"
+horizontal_alignment = 2

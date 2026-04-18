@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="ItemData" load_steps=8 format=3 uid="uid://3t0c1y4gx0jj"]
+
+[ext_resource type="Script" uid="uid://2qljwj32qxjv" path="res://Items/scripts/item_data.gd" id="1_hw0jr"]
+[ext_resource type="Script" uid="uid://ccupsnvq5n7t3" path="res://Items/Item_Effects/item_effect.gd" id="1_pw2eo"]
+[ext_resource type="Texture2D" uid="uid://culhiq0vrt88" path="res://Items/items.png" id="2_5vqjr"]
+[ext_resource type="Script" uid="uid://bvc7jsk6uo3oc" path="res://Items/Item_Effects/item_effect_heal.gd" id="2_yhh2t"]
+[ext_resource type="AudioStream" uid="uid://bhwog7i6rqax0" path="res://Items/Item_Effects/hp-up.wav" id="3_cvo6j"]
+
+[sub_resource type="Resource" id="Resource_se85w"]
+script = ExtResource("2_yhh2t")
+heal_amount = 2
+audio = ExtResource("3_cvo6j")
+use_description = ""
+metadata/_custom_type_script = "uid://bvc7jsk6uo3oc"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t8xv6"]
+atlas = ExtResource("2_5vqjr")
+region = Rect2(32, 0, 32, 32)
+
+[resource]
+script = ExtResource("1_hw0jr")
+name = "Poción"
+description = "Un líquido rojo intenso que restaura la vitalidad al instante. Su sabor es fuerte, pero su efecto es inmediato."
+texture = SubResource("AtlasTexture_t8xv6")
+effects = Array[ExtResource("1_pw2eo")]([SubResource("Resource_se85w"), null])
+metadata/_custom_type_script = "uid://2qljwj32qxjv"
